@@ -59,7 +59,7 @@ This file gets user input as needed and utilizes the functions and structures fo
 5. Call safetyAlgorithm() using ```current``` as the input, which will print the output required by the user.
 6. Check if the user wants to check if another resource-allocation state is safe. If so, repeat the while-loop. If not, break out of the while-loop by setting ```exit``` to true. 
 
-# Project Accomplishments
+# Answer to Project's Question
 The following displays assignmentExample.txt, which holds the snapshot described within the assignment in the format required by the program.
 ```
 0 1 0 ; 2 0 0 ; 3 0 2 ; 2 1 1 ; 0 0 2 ;
@@ -82,6 +82,13 @@ Exiting the program...
 ```
 
 As shown by the output, we know that the system is in a safe state. One possible safe sequence is as follows: {P1,P3,P4,P0,P2}.
+
+# Project Accomplishments
+I chose to implement the project using C++ rather than C due to my greater familiarity with the former.
+
+Although I had a basic understanding of Banker's Algorithm before working on this project, I didn't fully understand the actual algorithm or why it includes the steps that it does. After completing this assignment and working with the data structures involved in Banker's Algorithm, I have a much better understanding of each of its steps. I also feel that this project has strengthened my knowledge of why and how deadlocks can occurs, along with what makes a resource-allocation state safe vs. unsafe. 
+
+
 
 
 
