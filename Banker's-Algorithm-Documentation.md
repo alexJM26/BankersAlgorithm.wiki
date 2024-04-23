@@ -24,9 +24,9 @@ The function tableInput() is designated to output a state structure based on the
 
 ## state.cpp
 
-This file defines the two functions tableInput() and safetyAlgorithm().
+This file defines two functions: ```tableInput()``` and ```safetyAlgorithm()```.
 
-### tableInput()
+#### tableInput()
 
 
 
