@@ -59,10 +59,29 @@ This file gets user input as needed and utilizes the functions and structures fo
 5. Call safetyAlgorithm() using ```current``` as the input, which will print the output required by the user.
 6. Check if the user wants to check if another resource-allocation state is safe. If so, repeat the while-loop. If not, break out of the while-loop by setting ```exit``` to true. 
 
-# Full Execution Example
+# Project Accomplishments
+The following displays assignmentExample.txt, which holds the snapshot described within the assignment in the format required by the program.
+```
+0 1 0 ; 2 0 0 ; 3 0 2 ; 2 1 1 ; 0 0 2 ;
+-
+7 5 3 ; 3 2 2 ; 9 0 2 ; 2 2 2 ; 4 3 3 ;
+-
+3 3 2 ;
+```
 
+The following shows an example of the execution of the program using the above file as input.
+```
+[user@server Project2]$ ./bankersAlgorithm
+Please enter the name of the file: assignmentExample.txt
+--------
+The system IS in a safe state!
+The safe sequence: P1 P3 P4 P0 P2 
+--------
+Would you like to check another state? [y/n]: n
+Exiting the program...
+```
 
-# Project Acomplishments
+As shown by the output, we know that the system is in a safe state. One possible safe sequence is as follows: {P1,P3,P4,P0,P2}.
 
 
 
