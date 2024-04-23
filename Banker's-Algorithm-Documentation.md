@@ -2,6 +2,6 @@
 
 The goal of the project was to fulfill the requirements given by the following assignment:
 
-> The producer generates items and puts items onto the table. The consumer will pick up items. The table can only hold two items at the same time. When the table is complete, the producer will wait. When there are no items, the consumer will wait. We use semaphores to synchronize producer and consumer.  Mutual exclusion should be considered. We use threads in the producer program and consumer program. Shared memory is used for the “table”.
+> Considering a system with five processes P0 through P4 and three resources of type A, B, C. Resource type A has 10 instances, B has 5 instances and type C has 7 instances. Implement the Banker’s algorithm to answer the following question：Is the system in a safe state? If Yes, then what is the safe sequence? Your code should print out the safe sequence if the system is safe.
 
 This was to be done in either C or C++ and to be executable on a Linux machine. 
