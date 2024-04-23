@@ -26,11 +26,17 @@ The function tableInput() is designated to output a state structure based on the
 
 This file defines two functions: ```tableInput()``` and ```safetyAlgorithm()```.
 
-#### tableInput()
-
+### tableInput()
+This function takes the file input by the user and utilizes the information within it to create and return a state structure containing information on the resource-allocation state of the system. 
 
 
 ## bankersAlgorithm.cpp
+
+
+# Full Execution Example
+
+
+# Project Acomplishments
 
 
 
