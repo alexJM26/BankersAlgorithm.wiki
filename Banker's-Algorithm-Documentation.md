@@ -8,11 +8,11 @@ This was to be done in either C or C++ and to be executable on a Linux machine.
 
 # Project Overview 
 
-The project consists of three files.
+The project consists of three files. 
 
 ## state.hpp
 
-This file defines the state structure used to hold the input resource-allocation state and includes the headers of the two main functions used within the program: tableInput() and safetyAlgorithm().
+This file defines the state structure used to hold the input resource-allocation state and includes the headers of the two main functions used within the program: tableInput() and safetyAlgorithm(). Additionally, any C++ headers used within this project are included at the top of this file. 
 
 The state structure includes three internal data structures. The definitions for these structures were obtained from the book "Operating System Concepts - 9th Edition" by Abraham Silberschatz. 
 - ```available``` : Vector that holds the number of available resources. If available[j] = k, there are k instances of resource Rj available.
@@ -51,6 +51,7 @@ The steps of Banker's Algorithm mentioned in step 6 include the following (obtai
 3. Determine if the system is in a safe state by checking that ```finish[i] == true``` for all i. If this is not true, then the system is not in a safe state. 
 
 ## bankersAlgorithm.cpp
+This file gets user input as needed and utilizes the functions and structures found within state.hpp and state.cpp. 
 
 
 # Full Execution Example
