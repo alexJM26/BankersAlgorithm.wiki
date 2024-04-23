@@ -51,8 +51,13 @@ The steps of Banker's Algorithm mentioned in step 6 include the following (obtai
 3. Determine if the system is in a safe state by checking that ```finish[i] == true``` for all i. If this is not true, then the system is not in a safe state. 
 
 ## bankersAlgorithm.cpp
-This file gets user input as needed and utilizes the functions and structures found within state.hpp and state.cpp. 
-
+This file gets user input as needed and utilizes the functions and structures found within state.hpp and state.cpp. It does so using the following steps:
+1. Create a string ```fileName``` to hold the name of the resource-allocation file input by the user.
+2. Initialize a boolean ```exit``` to keep track of when the user wants to quit the program, and a character ```answer``` to hold the user's answer. 
+3. Ask the user for the name of the resource-allocation file and store this into ```fileName```.
+4. Call tableInput() using ```fileName``` as input and store the resulting state structure in ```current```.
+5. Call safetyAlgorithm() using ```current``` as the input, which will print the output required by the user.
+6. Check if the user wants to check if another resource-allocation state is safe. If so, repeat the while-loop. If not, break out of the while-loop by setting ```exit``` to true. 
 
 # Full Execution Example
 
