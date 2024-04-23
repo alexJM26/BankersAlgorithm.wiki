@@ -14,7 +14,24 @@ The project consists of three files.
 
 This file defines the state structure used to hold the input resource-allocation state and includes the headers of the two main functions used within the program: tableInput() and safetyAlgorithm().
 
-The state structure includes three internal data structures. 
-- ```available```
+The state structure includes three internal data structures. The definitions for these structures were obtained from the book "Operating System Concepts - 9th Edition" by Abraham Silberschatz. 
+- ```available``` : Vector that holds the number of available resources. If available[j] = k, there are k instances of resource Rj available.
+- ```max``` : Matrix that defines the maximum demand of each process. If max[i][j] = k, then process Pi may request at most k instances of resource type Rj.
+- ```allocation``` : Matrix that defines the number of resources of each type currently allocated to each process. If allocation[i][j] = k, then process Pi is currently allocated k instances of resource type Rj.
+- ```need``` : Matrix that indicates the remaining resources needs of each process. If need[i][j] = k, then process Pi may need k more instances of resource type Rj to complete its task. 
+
+The function tableInput() is designated to output a state structure based on the input file, while the safetyAlgorithm() function returns a true or false value based on if the state is safe (on top of printing its conclusion to the user). 
+
+## state.cpp
+
+This file defines the two functions tableInput() and safetyAlgorithm().
+
+### tableInput()
+
+
+
+## bankersAlgorithm.cpp
+
+
 
 
