@@ -14,7 +14,7 @@ The project consists of three files.
 
 This file defines the state structure used to hold the input resource-allocation state and includes the headers of the two main functions used within the program: tableInput() and safetyAlgorithm(). Additionally, any C++ headers used within this project are included at the top of this file. 
 
-The state structure includes three internal data structures. The definitions for these structures were obtained from the book "Operating System Concepts - 9th Edition" by Abraham Silberschatz. 
+The state structure includes four internal data structures. The definitions for these structures were obtained from the book "Operating System Concepts - 9th Edition" by Abraham Silberschatz. 
 - ```available``` : Vector that holds the number of available resources. If available[j] = k, there are k instances of resource Rj available.
 - ```max``` : Matrix that defines the maximum demand of each process. If max[i][j] = k, then process Pi may request at most k instances of resource type Rj.
 - ```allocation``` : Matrix that defines the number of resources of each type currently allocated to each process. If<br> allocation[i][j] = k, then process Pi is currently allocated k instances of resource type Rj.
