@@ -27,18 +27,28 @@ The function tableInput() is designated to output a state structure based on the
 This file defines two functions: ```tableInput()``` and ```safetyAlgorithm()```.
 
 ### tableInput()
-This function takes the file input by the user and utilizes the information within it to create and return a state structure containing information on the resource-allocation state of the system. To do so, it follows the following steps:
+This function takes the file input by the user and utilizes the information within it to create and return a state structure containing information on the resource-allocation state of the system. To do so, it follows the these steps:
 1. Creates a state object ```current``` to eventually hold the resource-allocation state described within the file. 
-2. Opens a input-file stream for the file provided by the user. 
+2. Opens a input-file stream for a file based on the string provided by the user. 
 3. Creates a string ```token``` to hold each token within the file and a vector ```currentRow``` to hold the current row of numbers within the data structures.
-4. Utilizing the format of the input file, looks through the file and fills the allocation matrix, the max matrix, and the available vector within ```current```. 
+4. Utilizing the format of the input file, ```token```, and ```currentRow```, looks through the file and fills the allocation matrix, the max matrix, and the available vector within ```current```. 
 5. From the information obtained about the maximum matrix and allocation matrix, fills the need matrix in ```current```.
 6. Closes the file-input stream and returns ```current```. 
 
 ### safetyAlgorithm()
+This function takes the state structure it was given as input and analyzes it using Banker's Algorithm to determine if it is safe. The function returns true if it is safe, prints that the system is in a safe state, and prints a possible safe sequence. If it is not safe, the function returns false and prints that the system is not in a safe state. To do so, the function follows these steps:
+1. Sets n to the amount of processes in the system and m to the amount of resources (obtained from the size of the maximum matrix and the available vector within the ```current``` state).
+2. Creates vector ```safeSequence``` to hold a possible safe sequence of the system.   
+3. Initializes the ```work``` vector to equal the ```available``` vector and initializes the ```finish`` vector to be of size n and to contain all "false"s. 
+4. Initialize a flag ```found``` to indicate if a valid process is found, ```seqNum``` to keep track of the current location within the safe sequence, and ```i``` to keep track of the current process being inspected. 
+5. Follow Banker's Algorithm, setting needed values within ```finish``` to true. 
+6. Return that the system is not in a safe state is there are any values within ```finish``` that are still false.
+7. Return the the system is in a safe state and the possible safe sequence within ```safeSequence``` if the above does not occur.
 
-
-
+The steps of Banker's Algorithm mentioned in step 6 include the following (obtained from the book "Operating System Concepts - 9th Edition" by Abraham Silberschatz):
+1. Find an index i such that: ```finish[i] == false``` && ```Need[i] <= Work```. If no such i exists, go to step 3.
+2. Compute the following: ```work = work + allocation[i]``` and ```finish[i] = true```. Go back to step 2.
+3. Determine if the system is in a safe state by checking that ```finish[i] == true``` for all i. If this is not true, then the system is not in a safe state. 
 
 ## bankersAlgorithm.cpp
 
